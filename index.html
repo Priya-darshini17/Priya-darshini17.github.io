@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Priyadarshini K, UI/UX designer and front-end developer</title>
+<meta name="claude:search" content="Personal portfolio of a UI/UX designer and front-end developer. Shows three projects (a mobile-first traffic app, a doctor appointment platform, an e-commerce re-engagement system), skills, hackathon results and contact links. Clean, light and dark layout with interactive layout sketches. Similar to a designer's Behance or personal site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#F6F7FB;--surface:#FFFFFF;--ink:#12182B;--muted:#566079;--line:#DCE0EA;
+  --accent:#2F5BFF;--accent-ink:#FFFFFF;--go:#12A862;--soft:#E9EEFF;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1220;--surface:#161B2E;--ink:#EEF1F9;--muted:#9AA4BE;--line:#262D45;
+  --accent:#7C98FF;--accent-ink:#0E1220;--go:#3DD68C;--soft:#1D2547;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0E1220;--surface:#161B2E;--ink:#EEF1F9;--muted:#9AA4BE;--line:#262D45;
+  --accent:#7C98FF;--accent-ink:#0E1220;--go:#3DD68C;--soft:#1D2547;color-scheme:dark;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-weight:500}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.mark{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:19px;color:var(--ink)!important}
+.hero{padding:56px 0 72px}
+.hero h1{font-size:clamp(40px,7.4vw,92px);font-weight:700;max-width:14ch}
+.hero h1 .go{color:var(--go)}
+.hero p{max-width:56ch;color:var(--muted);font-size:19px;margin:28px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.signal{display:flex;gap:7px;margin-top:44px;align-items:center;color:var(--muted);font-size:15px}
+.signal i{width:12px;height:12px;border-radius:50%;background:var(--line);display:block}
+.signal i:nth-child(1){animation:wave 3.6s infinite}
+.signal i:nth-child(2){animation:wave 3.6s .5s infinite}
+.signal i:nth-child(3){animation:wave 3.6s 1s infinite}
+@keyframes wave{0%,25%{background:var(--go)}45%,100%{background:var(--line)}}
+@media (prefers-reduced-motion:reduce){.signal i{animation:none}.signal i:first-child{background:var(--go)}html{scroll-behavior:auto}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(30px,4.5vw,48px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 40px}
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;padding:44px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:8px}
+.proj h3{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+.role{color:var(--muted);margin:0 0 18px;font-weight:500}
+.proj p{margin:0 0 14px}
+.proj ul{margin:0 0 16px;padding-left:20px}
+.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{margin:0;padding:3px 12px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:500}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;align-self:start}
+.ctrl{display:flex;gap:6px;margin-bottom:14px}
+.ctrl button{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.ctrl button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cap{font-size:14px;color:var(--muted);margin:14px 0 0}
+.stage{background:var(--bg);border-radius:12px;padding:16px;display:flex;justify-content:center;min-height:360px}
+.screen{width:260px;max-width:100%;transition:width .35s ease;border:2px solid var(--ink);border-radius:20px;padding:12px;display:grid;gap:10px;background:var(--surface);align-content:start}
+.screen.wide{width:100%}
+.screen.wide .gw{grid-template-columns:1fr 1fr}
+.gw{display:grid;gap:10px}
+.sk{border-radius:10px;background:var(--soft);padding:10px 12px;font-size:13px;font-weight:600}
+.sk small{display:block;font-weight:400;color:var(--muted)}
+.sk.map{min-height:110px;background:
+ linear-gradient(115deg,transparent 46%,var(--accent) 46% 49%,transparent 49%),
+ linear-gradient(20deg,transparent 58%,var(--line) 58% 61%,transparent 61%),var(--soft)}
+.sk.on{background:var(--accent);color:var(--accent-ink)}.sk.on small{color:inherit;opacity:.85}
+.sk .bar{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.sk .bar b{display:block;height:100%;width:62%;background:var(--go)}
+.top{height:10px;width:40%;border-radius:5px;background:var(--ink);opacity:.8}
+.view{display:grid;gap:10px}.view[hidden]{display:none}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.flow div{background:var(--soft);border-radius:10px;padding:12px;font-size:14px;font-weight:600;position:relative;min-height:84px}
+.flow div:not(:last-child):after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:8px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:translateY(-50%) rotate(45deg)}
+.flow div.end{background:var(--accent);color:var(--accent-ink)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.cols h3{font-size:22px;margin-bottom:12px}
+.cols ul{list-style:none;padding:0;margin:0}.cols li{padding:6px 0;border-bottom:1px solid var(--line)}
+.ach{display:grid;gap:0}
+.ach div{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.ach div:first-child{border-top:0}
+.ach b{font-family:"Bricolage Grotesque",sans-serif;font-size:20px;line-height:1.2}
+.ach span{color:var(--muted)}
+.contact h2{font-size:clamp(34px,6vw,68px);max-width:16ch}
+.contact .btns{margin-top:28px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){
+ .proj{grid-template-columns:1fr;gap:28px}
+ .cols{grid-template-columns:1fr;gap:28px}
+ .ach div{grid-template-columns:1fr;gap:6px}
+ .flow{grid-template-columns:1fr 1fr}.flow div:after{display:none}
+ nav .links{gap:14px;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="mark" href="#top">Priyadarshini K</a>
+<div class="links"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#wins">Achievements</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="top">
+<h1>I design mobile-first interfaces, then build them.</h1>
+<p>I’m Priyadarshini, a UI/UX designer and front-end developer studying Artificial Intelligence and Data Science in Puducherry. I design in Figma and Adobe XD and build with HTML, CSS, JavaScript, Tailwind CSS and React.js.</p>
+<div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="signal" aria-hidden="true"><i></i><i></i><i></i><span>Green wave: my first project, below.</span></div>
+</header>
+</div>
+
+<section id="work"><div class="wrap">
+<h2>Selected work</h2>
+<p class="lead">Three projects, from interface design through to working front-end code. The layout sketches show how each interface is structured. Try the controls.</p>
+
+<article class="proj">
+<div>
+<h3>G-Wave: Green Wave Traffic Optimizer</h3>
+<p class="role">UI/UX designer, built in React.js</p>
+<p>A mobile-first traffic app that predicts signal timings and recommends the fastest, least congested route from real-time traffic data, so drivers avoid delays.</p>
+<ul>
+<li>Designed the interface to show route choices and signal timing at a glance.</li>
+<li>Kept the layout responsive so it works across mobile devices.</li>
+<li>Implemented the interface in React.js.</li>
+</ul>
+<ul class="tags"><li>Mobile-first</li><li>Responsive</li><li>React.js</li><li>Figma</li></ul>
+</div>
+<div class="panel" data-group>
+<div class="ctrl" role="group" aria-label="Preview size"><button aria-pressed="true" data-w="phone">Phone</button><button aria-pressed="false" data-w="wide">Wide screen</button></div>
+<div class="stage"><div class="screen" id="gscreen">
+<div class="top"></div>
+<div class="gw">
+<div class="sk map">Live map</div>
+<div class="gw" style="grid-template-columns:1fr">
+<div class="sk on">Fastest route<small>Recommended</small></div>
+<div class="sk">Least congested<small>Alternative</small></div>
+<div class="sk">Signal timing<div class="bar"><b></b></div></div>
+</div></div></div></div>
+<p class="cap">Layout sketch: the same screen reflows from one column to two.</p>
+</div>
+</article>
+
+<article class="proj">
+<div>
+<h3>Medicloud</h3>
+<p class="role">UI/UX designer and front-end developer</p>
+<p>A web app for booking doctor appointments online and keeping digital health records, with secure role-based login for doctors and patients.</p>
+<ul>
+<li>Designed a responsive interface for appointment management and records.</li>
+<li>Created separate dashboards for doctors and patients.</li>
+<li>Connected the interface to a Flask and MongoDB back-end.</li>
+</ul>
+<ul class="tags"><li>Role-based dashboards</li><li>HTML, CSS, JavaScript</li><li>Flask</li><li>MongoDB</li></ul>
+</div>
+<div class="panel">
+<div class="ctrl" role="group" aria-label="Choose a dashboard"><button aria-pressed="true" data-v="pat">Patient</button><button aria-pressed="false" data-v="doc">Doctor</button></div>
+<div class="stage"><div class="screen" style="width:100%;max-width:340px">
+<div class="top"></div>
+<div class="view" id="pat">
+<div class="sk on">Book an appointment<small>Choose doctor and time</small></div>
+<div class="sk">Upcoming appointments</div>
+<div class="sk">My health records</div></div>
+<div class="view" id="doc" hidden>
+<div class="sk on">Appointments<small>Manage your schedule</small></div>
+<div class="sk">Patient records</div>
+<div class="sk">Availability</div></div>
+</div></div>
+<p class="cap">Layout sketch: one login, two dashboards.</p>
+</div>
+</article>
+
+<article class="proj">
+<div>
+<h3>E-Commerce Re-Engagement System</h3>
+<p class="role">Front-end developer</p>
+<p>An automated marketing system that studies abandoned carts and browsing history, then uses machine learning to predict the best discount offer for each shopper.</p>
+<ul>
+<li>Developed the front end on AWS (Lambda and S3).</li>
+<li>Published a paper on the system in IJRASET.</li>
+</ul>
+<ul class="tags"><li>HTML, CSS, JavaScript</li><li>AWS Lambda</li><li>AWS S3</li><li>Machine learning</li></ul>
+</div>
+<div class="panel">
+<div class="flow"><div>Abandoned cart</div><div>Browsing history</div><div>Model predicts the offer</div><div class="end">Best discount shown</div></div>
+<p class="cap">How the system moves from shopper behavior to an offer.</p>
+</div>
+</article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="lead">Design and code in one hand, so handoff to developers stays simple.</p>
+<div class="cols">
+<div><h3>Design</h3><ul><li>UI and UX design</li><li>Wireframing and prototyping</li><li>Responsive and mobile-first design</li><li>Dashboard design</li></ul></div>
+<div><h3>Tools</h3><ul><li>Figma</li><li>Adobe XD</li><li>Canva</li><li>Blender for 3D</li></ul></div>
+<div><h3>Build</h3><ul><li>HTML, CSS, Tailwind CSS</li><li>JavaScript, React.js</li><li>Python, MySQL</li><li>AWS Lambda and S3</li></ul></div>
+</div></div></section>
+
+<section id="wins"><div class="wrap">
+<h2>Achievements</h2>
+<div class="ach" style="margin-top:28px">
+<div><b>24-hour UI/UX design hackathon</b><span>Rablo.in. Built a user-focused design solution in a day, as a team, under a tight deadline.</span></div>
+<div><b>CodeSpark, 72-hour build challenge</b><span>Certificate of Excellence at a national-level challenge by the Web Developer Student Community, GEC Siwan.</span></div>
+<div><b>Script Stars, Web Escape</b><span>14th place of 50 at Titanium 2026 Tech Fest, Rajalakshmi Engineering College.</span></div>
+<div><b>Published paper</b><span>IJRASET: Emotional Resonance Matching for Personalized E-Commerce Re-Engagement System using Machine Learning and Generative AI.</span></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s design something people find easy to use.</h2>
+<p class="lead" style="margin-top:18px">I’m looking for an entry-level UI/UX designer role. B.Tech in Artificial Intelligence and Data Science, Sri Manakula Vinayagar Engineering College, Puducherry.</p>
+<div class="btns">
+<a class="btn p" href="mailto:priyadarshini172005@gmail.com">Email me</a>
+<a class="btn" href="https://linkedin.com/in/priya-darshini-karthikdasan">LinkedIn</a>
+<a class="btn" href="https://github.com/Priya-darshini17">GitHub</a>
+<a class="btn" href="tel:+919597386657">Call 95973 86657</a>
+</div></div></section>
+
+<footer><div class="wrap">Priyadarshini K, Puducherry, India</div></footer>
+
+<script>
+(function(){
+  var s=document.getElementById('gscreen');
+  document.querySelectorAll('[data-w]').forEach(function(b){b.addEventListener('click',function(){
+    s.classList.toggle('wide',b.dataset.w==='wide');
+    b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  })});
+  document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){
+    document.getElementById('pat').hidden=b.dataset.v!=='pat';
+    document.getElementById('doc').hidden=b.dataset.v!=='doc';
+    b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  })});
+})();
+</script>
+</body>
+</html>
